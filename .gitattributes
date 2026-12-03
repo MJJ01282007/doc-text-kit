@@ -1,0 +1,6 @@
+# 统一 LF，Windows 上也不做 CRLF 转换
+* text=auto eol=lf
+*.py text eol=lf
+*.md text eol=lf
+LICENSE text eol=lf
+.gitignore text eol=lf
