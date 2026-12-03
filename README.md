@@ -265,6 +265,18 @@ doc-text-kit/
 - **表格与多栏排版** 按视觉行切，不做栏位还原；
 - `TJ` 的字距推断是启发式的，个别 PDF 会出现词间少空格或多空格，跑一遍 `clean` 能修掉大部分。
 
+## 相关项目
+
+同系列的独立小工具，每个都能单独用：
+
+| 项目 | 干什么 |
+| --- | --- |
+| [text-verify](https://github.com/MJJ01282007/text-verify) | OCR/转录结果与原文逐词比对，标出漏/多/错/拆合 |
+| [lemma-lookup](https://github.com/MJJ01282007/lemma-lookup) | 英文查词与词形还原，内置 4.3 万条词形表 |
+| [para-reader](https://github.com/MJJ01282007/para-reader) | 双语平行阅读器：逐句对齐、查词、测试（桌面 + 网页） |
+
+本项目的定位：PDF/图片取字：文本层解析 + Windows OCR + 清洗 + 批量。
+
 ## License
 
 MIT，见 [LICENSE](LICENSE)。Copyright (c) 2026 MJJ01282007
