@@ -1,4 +1,4 @@
-# doc-text-kit
+# doc-text-kit · 文档取字工具：PDF / 图片 → 纯文本
 
 从 PDF / 图片里取文字的小工具。**零第三方依赖就能跑**：PDF 文本层用标准库自己解，图片 OCR 在 Windows 上直接调系统自带的 `Windows.Media.Ocr`，其他平台调 `tesseract`。
 
